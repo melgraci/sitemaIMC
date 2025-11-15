@@ -1,0 +1,17 @@
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\bin\Debug\net8.0-windows\helloWindowsForms.exe
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\bin\Debug\net8.0-windows\helloWindowsForms.deps.json
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\bin\Debug\net8.0-windows\helloWindowsForms.runtimeconfig.json
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\bin\Debug\net8.0-windows\helloWindowsForms.dll
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\bin\Debug\net8.0-windows\helloWindowsForms.pdb
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.Form1.resources
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.Properties.Resources.resources
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.csproj.GenerateResource.cache
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.AssemblyInfoInputs.cache
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.AssemblyInfo.cs
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.csproj.CoreCompileInputs.cache
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.dll
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\refint\helloWindowsForms.dll
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.pdb
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\helloWindowsForms.genruntimeconfig.cache
+C:\Users\melis\source\repos\helloWindowsForms\helloWindowsForms\obj\Debug\net8.0-windows\ref\helloWindowsForms.dll
